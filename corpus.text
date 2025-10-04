@@ -1,0 +1,5 @@
+This is a simple paragraph.Intent of this is to act
+like a corpus of words from which a vocab will be 
+built.This vocab will then be further used for tokenisation
+and detokentisation for large language model training.
+Test will be run using this corpus.
